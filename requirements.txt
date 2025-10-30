@@ -1,0 +1,9 @@
+streamlit
+langchain
+transformers
+torch
+sentence-transformers
+chromadb
+pypdf
+accelerate
+huggingface-hub
